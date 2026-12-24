@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.22)
 
 project(knobs VERSION 0.1.0)
 
-add_subdirectory("../JUCE" JUCE)
+add_subdirectory(JUCE)
 
 juce_add_plugin(knobs
         PRODUCT_NAME "knobs"
