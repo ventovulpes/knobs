@@ -4,7 +4,7 @@ a VST3 which adds 8 knobs
 
 ## Usage
 
-Download `knobs.vst3` and put in your plugins folder.
+Download `knobs.vst3.zip`, unzip it, and put the VST3 in your plugins folder.
 
 ## Building
 
